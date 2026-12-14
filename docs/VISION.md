@@ -2,9 +2,19 @@
 
 ## Propósito
 
-NEXUS aspira a ser una familia de productos de software útiles, coherentes y mantenibles. Su desarrollo parte de necesidades concretas y evita convertir la tecnología en un fin en sí mismo.
+NEXUS es una iniciativa tecnológica independiente que aspira a crear una familia de software, aplicaciones, herramientas y plataformas propias.
 
-La visión a largo plazo es construir un ecosistema que pueda abarcar aplicaciones, herramientas para Linux y, si los componentes alcanzan suficiente madurez, un sistema operativo propio.
+Su propósito es desarrollar tecnología útil, accesible y bien diseñada, favoreciendo la apertura, la interoperabilidad y el control del usuario.
+
+## Misión
+
+Crear productos tecnológicos que resuelvan necesidades concretas y que, juntos, puedan formar un ecosistema coherente sin perder su independencia.
+
+## Visión a largo plazo
+
+Construir progresivamente un ecosistema tecnológico propio que abarque Linux, aplicaciones para Android y otras plataformas, herramientas de inteligencia artificial y, si existe madurez técnica suficiente, un sistema operativo propio.
+
+NEXUS OS es una posibilidad estratégica a largo plazo, no una condición necesaria para el éxito de los demás productos.
 
 ## Qué queremos construir
 
@@ -12,7 +22,19 @@ La visión a largo plazo es construir un ecosistema que pueda abarcar aplicacion
 - Aplicaciones con una experiencia clara y consistente.
 - Componentes modulares que puedan mantenerse por separado.
 - Integraciones de IA prácticas, transparentes y controlables.
-- Software que pueda probarse, documentarse y distribuirse de forma responsable.
+- Software basado preferentemente en tecnologías y estándares abiertos.
+- Productos que puedan probarse, documentarse y distribuirse de forma responsable.
+
+## Principios
+
+1. Utilidad real antes que acumulación de funciones.
+2. Independencia técnica y capacidad de decisión.
+3. Prioridad por el código abierto y los estándares abiertos.
+4. Privacidad y control del usuario.
+5. Innovación práctica y verificable.
+6. Sencillez y claridad de uso.
+7. Calidad, documentación y mantenimiento.
+8. Evolución gradual y sostenible.
 
 ## Qué no queremos
 
@@ -21,11 +43,14 @@ La visión a largo plazo es construir un ecosistema que pueda abarcar aplicacion
 - Dependencias innecesarias entre aplicaciones.
 - Automatizaciones que actúen sobre el sistema sin permisos y límites claros.
 - Promesas de compatibilidad, rendimiento o seguridad que no estén verificadas.
+- Una dependencia obligatoria de una única plataforma, fabricante o proveedor.
 
 ## Estrategia
 
-NEXUS crecerá desde productos pequeños hacia una integración mayor. NEXUS Desktop y NEXUS News son líneas diferenciadas. NEXUS OS es una posibilidad estratégica a largo plazo, no un requisito para que los demás productos tengan éxito.
+NEXUS crecerá desde productos concretos hacia una integración mayor. NEXUS Desktop y NEXUS News son líneas diferenciadas. NEXUS OS podrá integrar componentes propios cuando estos hayan demostrado estabilidad y utilidad.
+
+Cada producto podrá desarrollarse y evolucionar de forma independiente. La integración será una ventaja, nunca una obligación que frene el progreso.
 
 ## Criterio de éxito
 
-Cada producto debe ser útil por sí mismo. El ecosistema será valioso si la integración aporta ventajas reales sin impedir que cada pieza funcione y evolucione de manera independiente.
+Cada producto debe ser útil por sí mismo. El ecosistema será valioso si la integración aporta ventajas reales sin reducir la libertad, la estabilidad o la capacidad de evolución de sus componentes.
